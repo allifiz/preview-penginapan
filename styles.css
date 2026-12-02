@@ -110,3 +110,157 @@ footer { background: #12271f; color: white; padding-block: 2rem; }
 @media (max-width: 360px) {
   .header-book { display: none; }
 }
+
+/* Royal Botanical Cipanas */
+.botanical {
+  --paper: #f5eee1;
+  --ink: #142e25;
+  --forest: #102c23;
+  --gold: #e9cc93;
+  --line: #cbbb9c;
+  --royal-dark: #0d261e;
+  --royal-light: #f8efdc;
+  --soft-gold: #cfaf73;
+  background: var(--paper);
+}
+.botanical .preview { background: #e7dac0; }
+.botanical .site-header {
+  color: var(--royal-light);
+  background: var(--royal-dark);
+  border: 0;
+}
+.botanical .navbar { min-height: 73px; }
+.botanical .brand img {
+  padding: 5px;
+  border-radius: 50%;
+  background: var(--paper);
+  width: 46px;
+  height: 46px;
+}
+.botanical nav a { font-family: var(--serif); font-size: 1rem; }
+.botanical nav a:hover, .botanical nav [aria-current] { text-decoration-color: var(--soft-gold); }
+.botanical .button { border-radius: 99px; padding-inline: 1.25rem; }
+.botanical .primary, .botanical .header-book {
+  color: #18291e;
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.botanical .primary:hover, .botanical .header-book:hover { background: #f7deb0; }
+.botanical .menu-toggle { color: var(--royal-light); background: transparent; border-color: #b99f71; }
+.header-flourish { height: 12px; display: grid; place-items: center; }
+.flourish {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  color: #9d7331;
+}
+.flourish::before, .flourish::after { content: ''; width: 46px; height: 1px; background: currentColor; }
+.flourish svg { width: 28px; height: 28px; }
+.header-flourish .flourish { width: 100%; color: var(--soft-gold); }
+.header-flourish .flourish::before, .header-flourish .flourish::after { flex: 1; }
+.header-flourish svg { width: 19px; height: 19px; }
+.royal-hero {
+  display: block;
+  min-height: auto;
+  overflow: hidden;
+  color: var(--royal-light);
+  background: radial-gradient(ellipse at 58% 20%, #1a3c2e, var(--royal-dark) 72%);
+}
+.royal-hero::after { content: none; }
+.royal-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(17rem,.91fr) minmax(0,1.65fr);
+  align-items: start;
+  gap: 2.3rem;
+  padding-top: 1.65rem;
+  padding-bottom: .7rem;
+}
+.royal-grid .hero-copy { padding: clamp(1.65rem, 4.5vw, 4.8rem) 0 7.5rem; position: relative; z-index: 1; }
+.royal-grid .hero-copy h1 { font-size: clamp(2.6rem, 5.45vw, 6.1rem); letter-spacing: -.045em; }
+.royal-grid h1 span, .royal-grid h1 em { display: block; }
+.royal-grid .hero-copy h1 + p { max-width: 31ch; }
+.royal-visual {
+  position: relative;
+  min-width: 0;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+  z-index: 1;
+}
+.royal-arch {
+  aspect-ratio: 1.23;
+  padding: 5px;
+  overflow: hidden;
+  border: 1.5px solid var(--soft-gold);
+  border-radius: 50% 50% 0 0 / 57% 57% 0 0;
+}
+.royal-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 61% center;
+  border: 1px solid var(--soft-gold);
+  border-radius: inherit;
+}
+.royal-inset {
+  position: absolute;
+  width: 32%;
+  bottom: 16%;
+  left: -4%;
+  border: 2px solid var(--soft-gold);
+  background: var(--forest);
+  padding: 3px;
+  box-shadow: 0 6px 18px #0007;
+}
+.royal-inset img { aspect-ratio: 1; object-fit: cover; object-position: 66%; }
+.hero-kawung {
+  position: absolute;
+  right: -28px;
+  top: 22px;
+  width: 110px;
+  color: #c8a064;
+  opacity: .44;
+  pointer-events: none;
+}
+.botanical-art { color: #adad75; position: absolute; pointer-events: none; }
+.royal-hero > .botanical-art { bottom: 20px; left: 0; z-index: 1; }
+.royal-wave { position: absolute; z-index: 2; bottom: -1px; width: 100%; height: clamp(52px,8.5vw,125px); pointer-events: none; }
+.royal-stay { position: relative; overflow: hidden; padding-block: 0 clamp(3rem, 7vw, 6rem); }
+.royal-stay > .shell { position: relative; z-index: 1; }
+.royal-stay > .botanical-art { right: -48px; bottom: -55px; transform: scaleX(-1); opacity: .55; }
+.royal-heading { text-align: center; margin-bottom: 2rem; }
+.royal-heading h2 { margin-block: .35rem; }
+.royal-heading p { margin-inline: auto; }
+.royal-rooms { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: clamp(1.25rem, 4vw, 3rem); align-items: start; }
+.royal-rooms .room:nth-child(2) { margin-top: 3.6rem; }
+.botanical .tile { background: transparent; border-color: var(--line); }
+.botanical .tile:hover { background: #ece1c9; border-color: #9d7331; }
+.botanical .tile img { border: 1px solid #b59560; }
+.royal-rooms .tile > div { padding-inline: .45rem; }
+.royal-more { margin-top: 1.7rem; text-align: center; }
+.botanical .intro { background: var(--royal-dark); color: var(--royal-light); }
+.botanical .intro .eyebrow, .botanical .band .eyebrow { color: var(--gold); }
+.intro-frame { position: relative; border: 1px solid var(--soft-gold); border-radius: 44% 44% 0 0 / 38% 38% 0 0; padding: 5px; }
+.intro-frame img { border-radius: inherit; border: 1px solid var(--soft-gold); }
+.corner-kawung { position: absolute; bottom: 10px; right: 10px; color: var(--gold); width: 38px; filter: drop-shadow(0 1px 1px #000); }
+.botanical .intro .button:not(.primary) { border-color: #b99f71; }
+.botanical .band, .botanical footer { background: var(--royal-dark); color: var(--royal-light); }
+.botanical .feature img { border-radius: 46% 0 0 0; border: 1px solid #b59560; }
+.botanical .gallery a img { border: 1px solid #b59560; }
+@media (max-width: 1050px) {
+  .botanical nav a { border-color: #b99f7166; }
+}
+@media (max-width: 760px) {
+  .royal-grid { grid-template-columns: 1fr; gap: .4rem; padding-top: 0; }
+  .royal-grid .hero-copy { padding: 1.8rem 0 .8rem; }
+  .royal-grid .hero-copy h1 { font-size: clamp(2.43rem, 8.7vw, 4.45rem); }
+  .royal-visual { margin: .8rem 0 1.65rem; padding-left: 0; }
+  .royal-arch { aspect-ratio: 1.04; }
+  .royal-inset { left: 4%; bottom: 10%; }
+  .royal-hero > .botanical-art { width: 125px; height: auto; left: auto; right: -40px; bottom: 24px; transform: scaleX(-1); }
+  .hero-kawung { width: 65px; opacity: .28; }
+  .royal-rooms { grid-template-columns: 1fr; }
+  .royal-rooms .room:nth-child(2) { margin-top: 0; }
+  .botanical .navbar .button { padding-inline: .72rem; }
+}
